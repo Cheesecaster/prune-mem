@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prune-mem"
+version = "0.1.0"
+description = "Cognitive pruning & memory leasing for autonomous agents. Turns context obesity into signal."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "prune-mem contributors"}]
+keywords = ["agent", "memory", "pruning", "context", "llm", "cognitive"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+distill = ["openai>=1.0"]
+vector = ["faiss-cpu>=1.7"]
+dev = ["pytest>=7.0", "black", "ruff"]
+
+[project.urls]
+"Homepage" = "https://github.com/Cheesecaster/prune-mem"
+"Issues" = "https://github.com/Cheesecaster/prune-mem/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
